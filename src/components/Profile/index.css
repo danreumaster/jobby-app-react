@@ -1,0 +1,52 @@
+.profile-container {
+  margin-top: 10px;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  width: 100%;
+  font-family: 'Roboto';
+  padding: 20px;
+  border-radius: 15px;
+  height: 250px;
+  margin-bottom: 20px;
+}
+.profile-img {
+  height: 60px;
+}
+.profile-name {
+  margin-top: 4px;
+  font-size: 20px;
+  color: #979aec;
+  margin-bottom: 4px;
+}
+.profile-bio {
+  color: #64748b;
+  font-size: 20px;
+}
+.profile-failure-container {
+  height: 170px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.profile-retry-btn {
+  background-color: #4f46e5;
+  border-radius: 4px;
+  font-size: 18px;
+  color: white;
+  border-width: 0px;
+}
+@media screen and (min-width: 768px) {
+  .profile-container {
+    height: 220px;
+  }
+  .profile-name {
+    font-size: 25px;
+  }
+  .profile-bio {
+    font-size: 18px;
+  }
+  .profile-failure-container {
+    height: 220px;
+  }
+}

@@ -1,0 +1,12 @@
+.salary-range-container {
+  margin-top: 20px;
+}
+.salary-range-heading {
+  font-size: 17px;
+  margin: 0px;
+}
+.salary-range-list {
+  list-style-type: none;
+  margin-left: 0px;
+  padding-left: 0px;
+}

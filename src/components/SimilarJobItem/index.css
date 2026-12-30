@@ -1,0 +1,22 @@
+.job-similar-item-title {
+  margin: 0px;
+  font-size: 20px;
+}
+.job-similar-item-paragraph {
+  font-size: 16px;
+}
+.job-similar-item-pkg {
+  font-size: 16px;
+  margin-left: auto;
+}
+@media screen and (min-width: 768px) {
+  .job-similar-item-title {
+    font-size: 25px;
+  }
+  .job-similar-item-paragraph {
+    font-size: 19px;
+  }
+  .job-similar-item-pkg {
+    font-size: 19px;
+  }
+}
